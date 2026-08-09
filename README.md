@@ -3,6 +3,7 @@
 A secure, tamper-proof decentralized application for managing, sharing, and verifying patient medical records using Ethereum, IPFS, and React.
 
 ## System Architecture
+<img width="1467" height="697" alt="image" src="https://github.com/user-attachments/assets/64a8a8a1-66f8-49ac-b05d-b37a63e56e14" />
 
 1. **Smart Contracts (Solidity)**: Handles access control (Hospital, Doctor, Insurance), record hashing verification, and digital signatures.
 2. **IPFS (Pinata)**: Stores the actual medical record files securely and returns a `CID` (Hash) which is stored on the immutable blockchain.
